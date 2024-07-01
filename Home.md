@@ -3,7 +3,8 @@
 ## SW Architecture
 
 - https://microservices.io/post/architecture/2024/04/14/architecture-is-multi-dimensional.html
-- https://newsletter.techworld-with-milan.com/p/documenting-software-architectures 
+- arc42 and C4 Model: https://newsletter.techworld-with-milan.com/p/documenting-software-architectures
+- EA in 1-pager: https://eaonapage.com/Enterprise%20Architecture%20on%20a%20Page%20(v2.1).pdf
 
 ## Poly repos with .NET Aspire
 
