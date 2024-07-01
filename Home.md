@@ -1,11 +1,18 @@
 # Features 
 
+## SW Architecture
+
+- https://microservices.io/post/architecture/2024/04/14/architecture-is-multi-dimensional.html
+- https://newsletter.techworld-with-milan.com/p/documenting-software-architectures 
+
 ## Poly repos with .NET Aspire
+
 - https://github.com/dotnet/aspire/discussions/1137#discussioncomment-8960478
   - Article: https://dev.to/dutchskull/poly-repo-support-for-dotnet-aspire-14d5
   - https://github.com/Dutchskull/Aspire.PolyRepo
 
 ### git-repo - monorepo vs poly-repos
+
 - https://git-repo.info/en/2020/03/agit-flow-and-git-repo/
 
 ## Transactional Outbox
