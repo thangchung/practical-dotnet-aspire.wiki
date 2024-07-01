@@ -8,4 +8,13 @@
 ### git-repo - monorepo vs poly-repos
 - https://git-repo.info/en/2020/03/agit-flow-and-git-repo/
 
+## Transactional Outbox
 
+- https://dev.to/bibendi/transactional-outbox-from-idea-to-open-source-34ia
+- https://github.com/adimiko/TransactionalBox
+- https://github.com/event-driven-io/Blumchen
+- https://github.com/rebus-org/Freakout
+
+## AI
+
+- https://github.com/parthshethia786/chatapp-dotnetAspire-ollama-phi3
