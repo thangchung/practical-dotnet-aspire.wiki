@@ -16,6 +16,10 @@
 
 - https://git-repo.info/en/2020/03/agit-flow-and-git-repo/
 
+## Restarting services from the dashboard
+
+- https://github.com/dotnet/aspire/issues/295
+
 ## Transactional Outbox
 
 - https://dev.to/bibendi/transactional-outbox-from-idea-to-open-source-34ia
