@@ -27,6 +27,12 @@
 - https://github.com/event-driven-io/Blumchen
 - https://github.com/rebus-org/Freakout
 
+## Feature Toggles
+- https://martinfowler.com/bliki/FeatureFlag.html
+- https://martinfowler.com/articles/feature-toggles.html
+- https://openfeature.dev/docs/reference/technologies/server/dotnet
+  - Make it work with .NET FeatureManagement: https://github.com/open-feature/dotnet-sdk-contrib/tree/main/test/OpenFeature.Contrib.Providers.FeatureManagement.Test
+
 ## AI
 
 - https://github.com/parthshethia786/chatapp-dotnetAspire-ollama-phi3
