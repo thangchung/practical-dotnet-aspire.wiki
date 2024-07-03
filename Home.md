@@ -36,8 +36,9 @@
 ## Multiple message types on one topic (Kafka) - MassTransit
 - https://github.com/MassTransit/MassTransit/discussions/2556
 
-## OpenTelemetry logging and tracing visualizer (try it)
-- https://github.com/asynkron/TraceLens
+## OpenTelemetry stuff
+- Logging and tracing visualizer (try it) => https://github.com/asynkron/TraceLens
+- Custom Otel: https://blog.codingmilitia.com/2023/09/05/observing-dotnet-microservices-with-opentelemetry-logs-traces-metrics/
 
 ## AI
 
