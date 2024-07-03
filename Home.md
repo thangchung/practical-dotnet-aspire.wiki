@@ -36,6 +36,9 @@
 ## Multiple message types on one topic (Kafka) - MassTransit
 - https://github.com/MassTransit/MassTransit/discussions/2556
 
+## OpenTelemetry logging and tracing visualizer (try it)
+- https://github.com/asynkron/TraceLens
+
 ## AI
 
 - https://github.com/parthshethia786/chatapp-dotnetAspire-ollama-phi3
