@@ -33,6 +33,9 @@
 - https://openfeature.dev/docs/reference/technologies/server/dotnet
   - Make it work with .NET FeatureManagement: https://github.com/open-feature/dotnet-sdk-contrib/tree/main/test/OpenFeature.Contrib.Providers.FeatureManagement.Test
 
+## Multiple message types on one topic (Kafka) - MassTransit
+- https://github.com/MassTransit/MassTransit/discussions/2556
+
 ## AI
 
 - https://github.com/parthshethia786/chatapp-dotnetAspire-ollama-phi3
