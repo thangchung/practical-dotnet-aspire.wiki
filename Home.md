@@ -27,6 +27,10 @@
 - https://github.com/event-driven-io/Blumchen
 - https://github.com/rebus-org/Freakout
 
+## Ef Interceptor
+- Audit: https://www.milanjovanovic.tech/blog/how-to-use-ef-core-interceptors
+  - Sample: https://github.com/MehdiMst00/AuditLogManager
+
 ## Feature Toggles
 - https://martinfowler.com/bliki/FeatureFlag.html
 - https://martinfowler.com/articles/feature-toggles.html
