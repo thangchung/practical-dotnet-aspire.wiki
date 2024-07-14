@@ -50,8 +50,11 @@
 ## Heterogeneous (multiple languages)
 - Nodejs: https://github.com/dotnet/aspire-samples/blob/main/samples/AspireWithNode/AspireWithNode.AppHost/Program.cs
 - Python: https://github.com/dotnet/aspire/tree/main/playground/python
+  - Flask: https://github.com/wmeints/aspire-python/tree/main/sample/apps/flask-service
+  - Flask Otel: https://tonybaloney.github.io/posts/using-dotnet-aspire-dashboard-for-python-opentelemetry.html
 - Java: https://github.com/dotnet/aspire/issues/4491
   - https://github.com/aliencube/aspire-contribs
+- And the sample should be like https://github.dev/jeastham1993/PlantBasedPizza
 
 ## AI
 
