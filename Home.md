@@ -12,9 +12,12 @@
   - Article: https://dev.to/dutchskull/poly-repo-support-for-dotnet-aspire-14d5
   - https://github.com/Dutchskull/Aspire.PolyRepo
 
-### git-repo - monorepo vs poly-repos
+### git-repo - mono repo vs poly-repos
 
 - https://git-repo.info/en/2020/03/agit-flow-and-git-repo/
+
+## DevEx
+- Lovely `devcontainer` set up: https://github.com/aliencube/aspire-contribs/blob/main/.devcontainer/on-create.sh
 
 ## Restarting services from the dashboard
 
@@ -43,6 +46,12 @@
 ## OpenTelemetry stuff
 - Logging and tracing visualizer (try it) => https://github.com/asynkron/TraceLens
 - Custom Otel: https://blog.codingmilitia.com/2023/09/05/observing-dotnet-microservices-with-opentelemetry-logs-traces-metrics/
+
+## Heterogeneous (multiple languages)
+- Nodejs: https://github.com/dotnet/aspire-samples/blob/main/samples/AspireWithNode/AspireWithNode.AppHost/Program.cs
+- Python: https://github.com/dotnet/aspire/tree/main/playground/python
+- Java: https://github.com/dotnet/aspire/issues/4491
+  - https://github.com/aliencube/aspire-contribs
 
 ## AI
 
