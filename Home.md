@@ -16,6 +16,9 @@
 
 - https://git-repo.info/en/2020/03/agit-flow-and-git-repo/
 
+## Modular monolith
+- https://github.com/SSWConsulting/SSW.VerticalSliceArchitecture/blob/main/src/VerticalSliceArchitectureTemplate/Host/ExceptionHandler.cs
+
 ## DevEx
 - Lovely `devcontainer` set up: https://github.com/aliencube/aspire-contribs/blob/main/.devcontainer/on-create.sh
 
