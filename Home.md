@@ -62,3 +62,4 @@
 ## AI
 
 - https://github.com/parthshethia786/chatapp-dotnetAspire-ollama-phi3
+- Code review on Github actions with OpenAI: https://github.com/bacongobbler/azure-blob-storage-upload/blob/main/.github/workflows/code-review.yml#L24
