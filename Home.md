@@ -51,6 +51,7 @@
 - Custom Otel: https://blog.codingmilitia.com/2023/09/05/observing-dotnet-microservices-with-opentelemetry-logs-traces-metrics/
 
 ## Heterogeneous (multiple languages)
+- https://learn.microsoft.com/en-us/dotnet/aspire/community-toolkit/overview
 - Nodejs: https://github.com/dotnet/aspire-samples/blob/main/samples/AspireWithNode/AspireWithNode.AppHost/Program.cs
 - Python: https://github.com/dotnet/aspire/tree/main/playground/python
   - Flask: https://github.com/wmeints/aspire-python/tree/main/sample/apps/flask-service
